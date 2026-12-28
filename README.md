@@ -1,0 +1,1 @@
+# SYNAPSE-Industrial-Al-PlatformV2-main
